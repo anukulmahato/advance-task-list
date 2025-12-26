@@ -1,0 +1,161 @@
+/* .counter {
+  width: 400px;
+  margin: 200px auto 0px;
+  h2 {
+    font-size: 48px;
+  }
+  button {
+    padding: 10px;
+    margin-top: 20px;
+  }
+}
+.todo {
+  width: 600px;
+  margin: 200px auto 0px;
+  ul {
+    list-style: none;
+    li {
+      padding: 10px;
+      margin: 3px 0px;
+      background-color: gray;
+      border-radius: 5px;
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+}
+button,
+input,
+select {
+  padding: 10px;
+}
+
+.panding {
+  background-color: yellow !important;
+}
+.complete {
+  background-color: green !important;
+  color: #fff;
+} */
+
+button,
+input,
+select {
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.trash {
+  background-color: red !important;
+  color: #fff;
+}
+body {
+  background-color: #14181f;
+}
+.task_area {
+  padding: 200px 0px;
+
+  .task_form {
+    width: 800px;
+    padding: 20px;
+    background: #1b2028;
+    border: 1px solid #363636;
+    border-radius: 10px;
+    margin-bottom: 30px;
+
+    h2 {
+      color: #fff;
+      padding-bottom: 10px;
+    }
+
+    .input_field {
+      input {
+        background-color: #171b23;
+        border: 1px solid #363636;
+        margin: 5px;
+        color: #ddd;
+      }
+      input[type="text"] {
+        width: 375px;
+      }
+      select {
+        background: #171b23;
+        color: #ddd;
+        margin: 0 5px;
+      }
+      button {
+        background: #1f7e7a;
+        color: #000;
+        border: 1px solid #1f7e7a;
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+.card {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+
+  .card_item {
+    border: 1px solid #363636;
+    width: 100%;
+    border-radius: 10px;
+
+    .pending_top {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      background: #453824;
+      border-radius: 10px 10px 0px 0px;
+
+      h2 {
+        color: #ddd;
+      }
+      span {
+        background: #171c24;
+        width: 30px;
+        height: 30px;
+        border-radius: 100px;
+        padding: 10px;
+        color: #fff;
+        text-align: center;
+        line-height: 10px;
+      }
+    }
+
+    .pending_bottom {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      .list {
+        padding: 15px;
+        border: 1px solid #1f7e7a;
+        border-radius: 10px;
+
+        p {
+          color: #ddd;
+          font-size: 18px;
+          line-height: 40px;
+        }
+        span {
+          color: #747474;
+        }
+        .status {
+          display: flex;
+          justify-content: end;
+          button {
+            padding: 5px 10px;
+            border-radius: 30px;
+          }
+        }
+      }
+    }
+  }
+}
+button {
+  cursor: pointer;
+}
